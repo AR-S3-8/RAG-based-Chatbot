@@ -1,4 +1,4 @@
-# 🚀 RAG-BASED CHATBOT WORKFLOW (n8n)
+# RAG-BASED CHATBOT WORKFLOW (n8n)
 
 This n8n workflow implements a **RAG (Retrieval-Augmented Generation) chatbot** 🤖 that can answer questions based on your company documents or any dataset you provide. The bot uses **Google Gemini embeddings**, **Pinecone vector store**, and an **AI Agent** for contextual answers.
 
@@ -61,5 +61,3 @@ This n8n workflow implements a **RAG (Retrieval-Augmented Generation) chatbot** 
 - Ensure your **Google AI API Key**, **Pinecone API Key**, and **Google Drive credentials** are properly configured in n8n.
 - Adjust the **window buffer memory** for longer or shorter conversation contexts.
 - The workflow is fully **modular**, so you can add more tools, vector stores, or embeddings as needed.
-
----
